@@ -33,7 +33,7 @@ header {
     padding: 15px;
 }
 
-/* ~ This will style the horizonal dividing line into a vertical dividing line */
+/* ~ This will style the horizontal dividing line into a vertical dividing line */
 .vertical-divider {
     width: 13px;
     height: 230px;
@@ -65,7 +65,7 @@ title-heading > h2 {
     align-items: center;
 }
 
-/* ~ This will stytle the horizontal dividing line in the header */
+/* ~ This will style the horizontal dividing line in the header */
 .header-divider {
     width: 100%;
     height: 13px;
@@ -100,7 +100,7 @@ li {
 
 /* & ------------------------------- */
 
-/* ~ This will style the horizontal dividing line that will seperate the header, main, and footer structural elements of the webpage */
+/* ~ This will style the horizontal dividing line that will separate the header, main, and footer structural elements of the webpage */
 .section-divider {
     width: 95%;
     height: 13px;
@@ -149,7 +149,7 @@ p {
     margin: auto;
 }
 
-/* ~ This will style the horizontal dividing line that will seperate each section of the main element */
+/* ~ This will style the horizontal dividing line that will separate each section of the main element */
 .main-divider {
     width: 100%;
     height: 13px;

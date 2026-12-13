@@ -11,14 +11,14 @@
 <hr>
 
 ## <p align="center">💫 Overview</p>
--   [ ] This is a warmly inviting personal portfolio website for myselg, EtariaLee a frontend developer. This website blends and showcases my journey, skills, and projects. It feels like a friendly conversation starter, and I welcome any visitors to explore my work and connect with me.
+-   [ ] This is a warmly inviting personal portfolio website for myself, EtariaLee a frontend developer. This website blends and showcases my journey, skills, and projects. It feels like a friendly conversation starter, and I welcome any visitors to explore my work and connect with me.
 
 <hr>
 
 ## <p align="center">🎨 Key Design Features</p>
 -   [ ] <b>Cherry Blossom theme</b> wraps the whole page in soft purples, mint greens, cherry blossom scheme like walking through a spring garden against the night sky.
--   [ ] <b>Custom Gradient Dividers</b> separates each section with flowing pinks and greens like silk ribbons elegantly seperating the header, main sections, and footer of the webpage.
--   [ ] <b>Flexbox Layout</b> keeps the header and footer perfectily balancedm with vintage pixel geishas flanking every page
+-   [ ] <b>Custom Gradient Dividers</b> separates each section with flowing pinks and greens like silk ribbons elegantly separating the header, main sections, and footer of the webpage.
+-   [ ] <b>Flexbox Layout</b> keeps the header and footer perfectly balanced with vintage pixel geishas flanking every page
 -   [ ] <b>Responsive Project Gallery Grid</b> lets the projects breathe, each piece paired with its own link to GitHub and Live
 Demo for each project, side by side like scrolls unfurling
 -   [ ] <b>Interactive Navigation</b> gently guides the visitor from the about section to the project to a friendly conversation that can arise from contacting me
@@ -29,7 +29,7 @@ Demo for each project, side by side like scrolls unfurling
 -   [ ] Simple practice to gain a better understanding of the power of adding CSS Styling to a webpage and how it can make it uniquely beautiful
     -   [ ] CSS or Cascading Style Sheet, is a language that paints a website with colors, fonts, layouts, and animations.
     -   [ ] CSS is used to create stunning webpages.
-    -   [ ] It can enhance the user experience, and can make a webpage unquie and stand out amongst the rest.
+    -   [ ] It can enhance the user experience, and can make a webpage unique and stand out amongst the rest.
     -   [ ] It is absolutely beautiful to see a webpage come to life and become even more beautiful.
 
 <hr>
@@ -88,11 +88,11 @@ Demo for each project, side by side like scrolls unfurling
             -   [ ] &lt;a href="/privacy"&gt;Privacy&lt;/a&gt;
                 -   [ ] Use the target attribute to open the link path in a new tab instead of the current page
                 -   [ ] <a href="/privacy" target="_blank">Privacy</a>
-                -   [ ] When the user clicks one of these external links, they would be redirected to a new page with the informat ion
+                -   [ ] When the user clicks one of these external links, they would be redirected to a new page with the information
 
 <hr>
 
-## <p align="center">✨ Encompaassed Technologies</p>
+## <p align="center">✨ Encompassed Technologies</p>
 -   [ ] HTML:
     -   [ ] Will be the structure and skeleton of how the app will appear on the webpageWill be the structure and skeleton of how the app will appear on the webpage
 -   [ ] CSS:
